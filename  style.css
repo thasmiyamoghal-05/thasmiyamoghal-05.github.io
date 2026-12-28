@@ -1,0 +1,134 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7fbff;
+    color: #243b53;
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+header {
+    background-color: white;
+    padding: 20px 8%;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h2 {
+    color: #379bd8;
+    font-size: 28px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #243b53;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #379bd8;
+}
+
+/* SECTIONS */
+section {
+    padding: 75px 10%;
+    text-align: center;
+}
+
+#home {
+    background: linear-gradient(135deg, #eaf6ff, #ffffff);
+    padding-top: 110px;
+    padding-bottom: 110px;
+}
+
+#home p:first-child {
+    color: #379bd8;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+#home h1 {
+    font-size: 42px;
+    color: #183b56;
+    margin: 15px 0;
+}
+
+#home h2 {
+    color: #379bd8;
+    margin-bottom: 15px;
+}
+
+#home a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background-color: #379bd8;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+section h2 {
+    color: #268bc8;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+section p {
+    max-width: 750px;
+    margin: 10px auto;
+}
+
+/* FOOTER */
+footer {
+    background-color: #e3f2fd;
+    text-align: center;
+    padding: 22px;
+    color: #315b78;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+    header {
+        padding: 15px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
